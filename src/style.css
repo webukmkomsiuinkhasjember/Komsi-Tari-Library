@@ -884,3 +884,14 @@ a:hover{color:#fff}
 .load-more-button:disabled{cursor:wait;opacity:.65}
 .load-more-wrap small{font-size:11px;color:#aaa2aa}
 @media(max-width:600px){.load-more-button{width:min(100%,320px)}}
+
+
+/* Halaman embed: bersih tanpa chrome situs, tetap responsif dan ringan. */
+.embed-mode{min-height:100vh;width:100%;overflow-x:hidden;background:var(--page-bg,#f7f5f0);}
+.embed-mode>.site-header,.embed-mode>footer{display:none!important;}
+.embed-mode>.hero,.embed-mode>.home-section,.embed-mode>.detail-page,.embed-mode>.listing{width:min(100% - 32px,1180px);margin-left:auto;margin-right:auto;}
+.embed-mode>.hero{margin-top:0;border-radius:0 0 28px 28px;}
+.embed-mode>.detail-page{padding-top:28px;}
+.embed-mode .embed-original-home-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:14px;padding:11px 17px;border:1px solid rgba(30,45,40,.2);border-radius:999px;background:rgba(255,255,255,.82);color:inherit;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 5px 18px rgba(20,30,25,.08);}
+.embed-mode .embed-original-home-button:focus-visible{outline:3px solid #8caa9a;outline-offset:3px;}
+@media(max-width:640px){.embed-mode>.hero,.embed-mode>.home-section,.embed-mode>.detail-page,.embed-mode>.listing{width:100%;}.embed-mode>.hero{border-radius:0 0 22px 22px;}.embed-mode>.home-section{padding-left:18px;padding-right:18px;}}
