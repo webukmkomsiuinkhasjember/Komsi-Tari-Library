@@ -1457,7 +1457,7 @@ button:disabled{cursor:not-allowed}
 .embed-mode .hero-copy{width:min(100%,690px)}
 .embed-mode .hero h1{max-width:680px;font-size:clamp(40px,6vw,72px);line-height:1.06}
 .embed-mode .hero p{max-width:510px;font-size:clamp(14px,1.4vw,16px);line-height:1.8}
-.embed-mode .home-search{max-width:570px;min-height:58px}
+.embed-mode .home-search{max-width:520px;min-height:58px}
 .embed-mode .home-search input{font-size:14px}
 .embed-mode .embed-original-home-button{min-height:42px;padding:0 15px;border-radius:11px}
 .embed-mode>.home-section{
@@ -1635,8 +1635,8 @@ button:disabled{cursor:not-allowed}
     grid-template-columns:minmax(0,1fr) 42px!important;
     align-items:center!important;
     justify-content:stretch!important;
-    width:100%!important;
-    max-width:570px!important;
+    width:94%!important;
+    max-width:520px!important;
     min-width:0!important;
     margin:20px 0 0!important;
     gap:8px!important;
