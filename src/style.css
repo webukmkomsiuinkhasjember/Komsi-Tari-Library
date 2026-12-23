@@ -1437,3 +1437,145 @@ button:disabled{cursor:not-allowed}
  html{scroll-behavior:auto}
  *,*:before,*:after{transition:none!important;animation:none!important}
 }
+
+
+/* EMBED HOMEPAGE — final layout and interaction consistency pass */
+.embed-mode{
+  width:100%;
+  min-height:100vh;
+  padding:0 0 42px;
+  overflow-x:clip;
+  background:#0b0b0e!important;
+  color:#f7f4f5;
+}
+.embed-mode>.hero{
+  width:100%;
+  min-height:clamp(420px,48vw,590px);
+  padding:clamp(52px,7vw,92px) max(22px,calc((100% - 1160px)/2));
+  border-radius:0 0 26px 26px;
+}
+.embed-mode .hero-copy{width:min(100%,690px)}
+.embed-mode .hero h1{max-width:680px;font-size:clamp(40px,6vw,72px);line-height:1.06}
+.embed-mode .hero p{max-width:510px;font-size:clamp(14px,1.4vw,16px);line-height:1.8}
+.embed-mode .home-search{max-width:570px;min-height:58px}
+.embed-mode .home-search input{font-size:14px}
+.embed-mode .embed-original-home-button{min-height:42px;padding:0 15px;border-radius:11px}
+.embed-mode>.home-section{
+  width:min(calc(100% - 56px),1160px);
+  padding:48px 0 0;
+  margin:0 auto;
+  background:transparent!important;
+}
+.embed-mode .section-heading{
+  min-width:0;
+  align-items:flex-end;
+  margin:0 0 20px;
+  gap:16px;
+}
+.embed-mode .section-heading h2{font-size:clamp(22px,2.5vw,28px);line-height:1.2}
+.embed-mode .section-heading>button{min-height:38px;padding:0 12px;border-radius:10px}
+.embed-mode .category-cards{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  align-items:stretch;
+  gap:14px;
+}
+.embed-mode .category-card{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  min-height:100%;
+  padding:0 0 15px;
+  border-radius:14px;
+}
+.embed-mode .category-art{width:100%;aspect-ratio:1.45/1;flex:0 0 auto}
+.embed-mode .category-card b{display:block;margin:0;padding:13px 13px 5px;font-size:13px}
+.embed-mode .category-card small{display:block;margin:0;padding:0 13px;font-size:11px;line-height:1.55}
+.embed-mode .home-popular.cards,
+.embed-mode .home-documentation.cards{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  align-items:stretch;
+  gap:16px;
+}
+.embed-mode .home-popular article,
+.embed-mode .home-documentation article{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  min-height:100%;
+  padding:0 0 14px;
+  border-radius:14px;
+}
+.embed-mode .home-popular .home-thumb{display:block;width:100%;aspect-ratio:16/10;flex:0 0 auto}
+.embed-mode .home-popular .home-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.embed-mode .home-popular article>small,
+.embed-mode .home-documentation article>small{margin:14px 14px 5px;font-size:10px}
+.embed-mode .home-popular article h3,
+.embed-mode .home-documentation article h3{margin:0 14px 7px;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.embed-mode .home-popular article p,
+.embed-mode .home-documentation article p{margin:0 14px 12px;font-size:11px;line-height:1.6;flex:1}
+.embed-mode .home-popular article .detail-open,
+.embed-mode .home-documentation article .detail-open{align-self:flex-start;margin:0 14px;padding:0 11px;min-height:35px}
+.embed-mode .home-documentation .photo-carousel{width:100%;aspect-ratio:16/10;flex:0 0 auto;overflow:hidden}
+.embed-mode .home-documentation .photo-main{width:100%;height:100%}
+.embed-mode .home-documentation .photo-main img{width:100%;height:100%;object-fit:cover}
+.embed-mode .home-documentation .photo-arrow{width:34px;height:34px}
+.embed-mode .home-documentation .photo-count{font-size:10px}
+.embed-mode .home-documentation .photo-dots{bottom:8px}
+.embed-mode button{touch-action:manipulation}
+.embed-mode button:focus-visible,
+.embed-mode a:focus-visible,
+.embed-mode input:focus-visible{outline:2px solid #ff9bad!important;outline-offset:3px}
+@media(max-width:980px){
+  .embed-mode>.home-section{width:min(calc(100% - 44px),860px);padding-top:40px}
+  .embed-mode .category-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .embed-mode .home-popular.cards,
+  .embed-mode .home-documentation.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .embed-mode{padding-bottom:28px}
+  .embed-mode>.hero{
+    width:100%;
+    min-height:430px;
+    padding:52px 20px 40px;
+    border-radius:0 0 20px 20px;
+    background-position:58% center;
+  }
+  .embed-mode .hero h1{font-size:clamp(35px,9vw,48px);line-height:1.08}
+  .embed-mode .hero p{margin:15px 0 19px;font-size:13px;line-height:1.7}
+  .embed-mode .home-search{min-height:52px;padding:5px 6px 5px 11px;border-radius:12px}
+  .embed-mode .home-search input{height:40px;font-size:12px}
+  .embed-mode .home-search>button{width:40px;height:40px;flex-basis:40px}
+  .embed-mode .embed-original-home-button{min-height:40px;font-size:11px}
+  .embed-mode>.home-section{width:calc(100% - 36px);padding-top:34px}
+  .embed-mode .section-heading{align-items:center;gap:8px;margin-bottom:14px}
+  .embed-mode .section-heading small{font-size:8px;letter-spacing:.12em}
+  .embed-mode .section-heading h2{font-size:19px}
+  .embed-mode .section-heading>button{min-height:33px;padding:0 8px;font-size:9px;gap:4px}
+  .embed-mode .category-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .embed-mode .category-art{aspect-ratio:1.35/1}
+  .embed-mode .category-card{padding-bottom:12px;border-radius:11px}
+  .embed-mode .category-card b{padding:10px 10px 4px;font-size:11px}
+  .embed-mode .category-card small{padding:0 10px;font-size:9px;line-height:1.5}
+  .embed-mode .home-popular.cards,
+  .embed-mode .home-documentation.cards{grid-template-columns:1fr;gap:12px}
+  .embed-mode .home-popular article,
+  .embed-mode .home-documentation article{border-radius:12px}
+  .embed-mode .home-popular .home-thumb,
+  .embed-mode .home-documentation .photo-carousel{aspect-ratio:16/9}
+  .embed-mode .home-popular article>small,
+  .embed-mode .home-documentation article>small{margin:11px 12px 4px;font-size:9px}
+  .embed-mode .home-popular article h3,
+  .embed-mode .home-documentation article h3{margin:0 12px 5px;font-size:13px}
+  .embed-mode .home-popular article p,
+  .embed-mode .home-documentation article p{margin:0 12px 10px;font-size:10px}
+  .embed-mode .home-popular article .detail-open,
+  .embed-mode .home-documentation article .detail-open{margin:0 12px;min-height:34px;font-size:10px}
+}
+@media(max-width:360px){
+  .embed-mode>.hero{padding-left:16px;padding-right:16px}
+  .embed-mode>.home-section{width:calc(100% - 28px)}
+  .embed-mode .section-heading>button{font-size:8px;padding:0 6px}
+  .embed-mode .category-cards{gap:7px}
+}
