@@ -1619,9 +1619,9 @@ button:disabled{cursor:not-allowed}
 }
 
 
-/* MOBILE FIX: left-align homepage search field and keep its action button at the right */
+
+/* EMBED HOMEPAGE ONLY: align the mobile search field and button */
 @media(max-width:640px){
-  .hero-copy,
   .embed-mode .hero-copy{
     width:100%!important;
     max-width:100%!important;
@@ -1630,7 +1630,6 @@ button:disabled{cursor:not-allowed}
     text-align:left!important;
     align-items:flex-start!important;
   }
-  .home-search,
   .embed-mode .home-search{
     display:grid!important;
     grid-template-columns:minmax(0,1fr) 42px!important;
@@ -1644,7 +1643,6 @@ button:disabled{cursor:not-allowed}
     padding:6px 7px 6px 12px!important;
     flex-direction:unset!important;
   }
-  .home-search>div,
   .embed-mode .home-search>div{
     display:flex!important;
     width:100%!important;
@@ -1656,7 +1654,6 @@ button:disabled{cursor:not-allowed}
     justify-self:stretch!important;
     text-align:left!important;
   }
-  .home-search input,
   .embed-mode .home-search input{
     display:block!important;
     width:100%!important;
@@ -1664,7 +1661,6 @@ button:disabled{cursor:not-allowed}
     text-align:left!important;
     font-size:12px!important;
   }
-  .home-search>button,
   .embed-mode .home-search>button{
     display:grid!important;
     place-items:center!important;
