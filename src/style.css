@@ -876,3 +876,11 @@ a:hover{color:#fff}
 .upload-progress-track span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#a91c38,#f06a83);transition:width .15s ease}
 .upload-progress>small{color:#d1c6cb;font-size:10px;overflow-wrap:anywhere}
 .upload-progress[role=status]{aria-live:polite}
+
+/* Progressive catalog loading */
+.load-more-wrap{display:flex;flex-direction:column;align-items:center;gap:9px;margin:30px auto 12px;text-align:center}
+.load-more-button{min-height:46px;padding:0 24px;border:1px solid #9d4057;border-radius:999px;background:linear-gradient(135deg,#8f1835,#bd3555);color:#fff;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 8px 24px #9d244022;transition:transform .18s ease,filter .18s ease}
+.load-more-button:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.1)}
+.load-more-button:disabled{cursor:wait;opacity:.65}
+.load-more-wrap small{font-size:11px;color:#aaa2aa}
+@media(max-width:600px){.load-more-button{width:min(100%,320px)}}
