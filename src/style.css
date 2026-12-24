@@ -1724,3 +1724,41 @@ button:disabled{cursor:not-allowed}
 .archive-listing .actions button{min-height:32px;padding:5px 7px;font-size:9px}
 }
 @media(max-width:380px){.archive-listing>.cards{grid-template-columns:1fr}.archive-listing .catalog-thumb,.archive-listing .photo-carousel{aspect-ratio:16/9}}
+
+/* Archive discovery and empty-result guidance */
+.archive-intro{
+  max-width:720px;margin:0 0 22px!important;
+  color:#bdb5be!important;font-size:14px;line-height:1.8;
+}
+.archive-listing .results-count b{color:#fff;font-weight:800;font-variant-numeric:tabular-nums}
+.archive-listing .archive-empty-state{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:10px;min-height:245px;margin-top:4px;padding:32px 20px;
+  border:1px dashed #55434d;border-radius:16px;
+  background:radial-gradient(ellipse at top,#30212a 0%,#19171d 68%);
+  text-align:center;
+}
+.archive-listing .archive-empty-icon{
+  display:grid;place-items:center;width:48px;height:48px;
+  border:1px solid #754454;border-radius:50%;background:#2b1d25;color:#f08da1;
+}
+.archive-listing .archive-empty-state h2{
+  margin:3px 0 0;color:#fff;font:700 20px Manrope;
+}
+.archive-listing .archive-empty-state p{
+  max-width:440px;margin:0;color:#bdb5be;font-size:12px;line-height:1.7;
+}
+.archive-listing .archive-empty-state button{
+  min-height:40px;margin-top:7px;padding:0 16px;
+  border:1px solid #754454;border-radius:9px;
+  background:#2b1d25;color:#ffeaf0;font-size:11px;font-weight:750;
+}
+.archive-listing .archive-empty-state button:hover{background:#3a222d;border-color:#c45c75}
+.archive-listing .load-more-wrap small{color:#aaa2aa;font-size:11px;text-align:center}
+.archive-listing .load-more-button:disabled{opacity:.6;cursor:wait}
+@media(max-width:640px){
+  .archive-intro{margin-bottom:17px!important;font-size:12px;line-height:1.7}
+  .archive-listing .archive-empty-state{min-height:210px;padding:25px 16px}
+  .archive-listing .archive-empty-state h2{font-size:18px}
+  .archive-listing .archive-empty-state p{font-size:11px}
+}
